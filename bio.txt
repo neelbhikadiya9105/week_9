@@ -1,0 +1,3 @@
+name: Neelkumar bharatbhai bhikadiya
+school: confederation college
+course: cp390 softwere development and deploy
